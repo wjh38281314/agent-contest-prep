@@ -19,7 +19,13 @@
 ```text
 .
 ├── README.md
+├── QUICKSTART.md
+├── PLAN.md
 ├── .gitignore
+├── week-00/
+│   ├── README.md
+│   ├── cases.md
+│   └── notes.md
 └── week-01/
     ├── react_loop.py
     ├── tasks.txt
@@ -28,6 +34,11 @@
 
 | 文件 | 说明 |
 |---|---|
+| `QUICKSTART.md` | 一页纸速览：赛项考查方式、比赛当天 4 小时节奏、三份必读资料与首次 30 分钟动作 |
+| `week-00/README.md` | 首次平台跑通记录：两节点工作流编排、参数配置、测试结果与问题归因 |
+| `week-00/cases.md` | 测试用例表：已执行用例与待补的四条边界用例 |
+| `week-00/notes.md` | 关键点笔记：连线的双重作用、节点命名、操作顺序与平台口径 |
+| `PLAN.md` | 自 2026-11-25 至省赛的周计划：阶段划分、每周任务、资料清单与赛前检查清单 |
 | `week-01/react_loop.py` | 两轮 ReAct 循环示例，演示 Thought → Action → Observation → Answer 的基本控制流 |
 | `week-01/tasks.txt` | 备赛节点清单，格式为 `YYYY-MM-DD,事项`，作为示例程序的输入数据 |
 | `week-01/notes.md` | 每周记录模板，用于记录改动内容、动机、运行结果与后续计划 |
